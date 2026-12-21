@@ -91,3 +91,40 @@ export const aiAssistantInfo = {
     "Skräddarsydda AI-lösningar – Anpassade system för just ditt företag."
   ]
 };
+export const projects = [
+  {
+    name: "Nordic Candy Lab",
+    domain: "nordiccandylab.com",
+    url: "https://nordiccandylab.com",
+    category: "B2B-handel",
+    description: "Grossistplattform för skandinaviskt godis riktad till distributörer i Asien."
+  },
+  {
+    name: "Reputexa",
+    domain: "reputexa.eu",
+    url: "https://reputexa.eu",
+    category: "SaaS",
+    description: "Tjänst för företag som vill hantera sitt rykte och sina omdömen på nätet."
+  },
+  {
+    name: "MatchingHotels",
+    domain: "matchinghotels.com",
+    url: "https://matchinghotels.com",
+    category: "AI-tjänst",
+    description: "AI-driven hotellsök där du beskriver resan med egna ord och får rum som passar hela sällskapet."
+  },
+  {
+    name: "Bytatfilter",
+    domain: "bytatfilter.se",
+    url: "https://bytatfilter.se",
+    category: "E-handel",
+    description: "Webbshop för filter med smidig beställning och snabb leverans."
+  },
+  {
+    name: "Filterbytet",
+    domain: "filterbytet.se",
+    url: "https://filterbytet.se",
+    category: "E-handel",
+    description: "Webbshop för kolfilter till köksfläktar med passformsgaranti och prenumeration."
+  }
+];

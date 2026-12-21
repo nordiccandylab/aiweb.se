@@ -43,6 +43,7 @@ const Navbar = () => {
   const navItems = [
     { label: 'Hem', id: 'home' },
     { label: 'Tjänster', id: 'services' },
+    { label: 'Projekt', id: 'projects' },
     { label: 'Kontakt', id: 'contact' }
   ];
 
