@@ -114,13 +114,6 @@ export const projects = [
     description: "AI-driven hotellsök där du beskriver resan med egna ord och får rum som passar hela sällskapet."
   },
   {
-    name: "Bytatfilter",
-    domain: "bytatfilter.se",
-    url: "https://bytatfilter.se",
-    category: "E-handel",
-    description: "Webbshop för filter med smidig beställning och snabb leverans."
-  },
-  {
     name: "Filterbytet",
     domain: "filterbytet.se",
     url: "https://filterbytet.se",
